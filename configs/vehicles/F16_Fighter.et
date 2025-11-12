@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EntityTemplate version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<General>
+		<Name>F-16 Multirole Fighter</Name>
+		<Description>Agile multirole fighter with excellent maneuverability</Description>
+	</General>
+
+	<CustomComponents>
+		<!-- Aircraft Configuration -->
+		<AircraftConfiguration>
+			<Preset>FIGHTER_JET</Preset>
+		</AircraftConfiguration>
+
+		<!-- Flight Physics -->
+		<FlightPhysicsComponent>
+			<Mass>9500</Mass>
+			<WingArea>27.9</WingArea>
+			<DragCoefficient>0.022</DragCoefficient>
+			<MaxLiftCoefficient>1.8</MaxLiftCoefficient>
+			<StallAngle>15</StallAngle>
+		</FlightPhysicsComponent>
+
+		<!-- Engine System -->
+		<EngineComponent>
+			<Type>TURBOFAN</Type>
+			<MaxThrust>127000</MaxThrust>
+			<MilitaryThrust>79000</MilitaryThrust>
+			<IdleThrust>20000</IdleThrust>
+			<HasAfterburner>true</HasAfterburner>
+			<SpoolUpTime>1.8</SpoolUpTime>
+			<SpoolDownTime>1.2</SpoolDownTime>
+			<OptimalAltitude>12000</OptimalAltitude>
+			<OptimalEfficiency>0.82</OptimalEfficiency>
+			<FuelConsumptionMax>850</FuelConsumptionMax>
+			<HasThrustReversers>false</HasThrustReversers>
+		</EngineComponent>
+
+		<!-- Main Wing (Left) -->
+		<WingComponent name="MainWingLeft">
+			<Side>LEFT</Side>
+			<Type>MAIN_WING</Type>
+			<TotalArea>13.95</TotalArea>
+			<AspectRatio>3.2</AspectRatio>
+			<OswaldEfficiency>0.78</OswaldEfficiency>
+			<LiftCurveSlope>5.5</LiftCurveSlope>
+			<ZeroLiftAoA>0</ZeroLiftAoA>
+		</WingComponent>
+
+		<!-- Main Wing (Right) -->
+		<WingComponent name="MainWingRight">
+			<Side>RIGHT</Side>
+			<Type>MAIN_WING</Type>
+			<TotalArea>13.95</TotalArea>
+			<AspectRatio>3.2</AspectRatio>
+			<OswaldEfficiency>0.78</OswaldEfficiency>
+			<LiftCurveSlope>5.5</LiftCurveSlope>
+			<ZeroLiftAoA>0</ZeroLiftAoA>
+		</WingComponent>
+
+		<!-- Control Surfaces -->
+		<ControlSurfaceComponent name="AileronLeft">
+			<Type>AILERON_LEFT</Type>
+			<MaxDeflection>25</MaxDeflection>
+			<DeflectionRate>70</DeflectionRate>
+			<Area>1.0</Area>
+			<Effectiveness>0.92</Effectiveness>
+			<Position>-5 0 -1.5</Position>
+			<MomentArm>5.0</MomentArm>
+		</ControlSurfaceComponent>
+
+		<ControlSurfaceComponent name="AileronRight">
+			<Type>AILERON_RIGHT</Type>
+			<MaxDeflection>25</MaxDeflection>
+			<DeflectionRate>70</DeflectionRate>
+			<Area>1.0</Area>
+			<Effectiveness>0.92</Effectiveness>
+			<Position>5 0 -1.5</Position>
+			<MomentArm>5.0</MomentArm>
+		</ControlSurfaceComponent>
+
+		<ControlSurfaceComponent name="ElevatorLeft">
+			<Type>ELEVATOR_LEFT</Type>
+			<MaxDeflection>30</MaxDeflection>
+			<DeflectionRate>55</DeflectionRate>
+			<Area>1.3</Area>
+			<Effectiveness>0.95</Effectiveness>
+			<Position>-2.5 0 -5.5</Position>
+			<MomentArm>5.5</MomentArm>
+		</ControlSurfaceComponent>
+
+		<ControlSurfaceComponent name="ElevatorRight">
+			<Type>ELEVATOR_RIGHT</Type>
+			<MaxDeflection>30</MaxDeflection>
+			<DeflectionRate>55</DeflectionRate>
+			<Area>1.3</Area>
+			<Effectiveness>0.95</Effectiveness>
+			<Position>2.5 0 -5.5</Position>
+			<MomentArm>5.5</MomentArm>
+		</ControlSurfaceComponent>
+
+		<ControlSurfaceComponent name="Rudder">
+			<Type>RUDDER</Type>
+			<MaxDeflection>30</MaxDeflection>
+			<DeflectionRate>45</DeflectionRate>
+			<Area>1.8</Area>
+			<Effectiveness>0.88</Effectiveness>
+			<Position>0 1.5 -6</Position>
+			<MomentArm>6.0</MomentArm>
+		</ControlSurfaceComponent>
+
+		<!-- Flight Control Input -->
+		<FlightControlInputComponent>
+			<ControlMode>SIMULATION</ControlMode>
+			<PitchSensitivity>1.1</PitchSensitivity>
+			<RollSensitivity>1.2</RollSensitivity>
+			<YawSensitivity>0.8</YawSensitivity>
+			<ThrottleSensitivity>0.5</ThrottleSensitivity>
+			<MouseControl>true</MouseControl>
+			<JoystickSupport>true</JoystickSupport>
+			<Deadzone>0.1</Deadzone>
+			<InputSmoothing>0.8</InputSmoothing>
+		</FlightControlInputComponent>
+	</CustomComponents>
+
+	<VehicleProperties>
+		<Mass>9500</Mass>
+		<MaxSpeed>650</MaxSpeed>
+		<CruiseSpeed>250</CruiseSpeed>
+		<ServiceCeiling>15000</ServiceCeiling>
+	</VehicleProperties>
+</EntityTemplate>

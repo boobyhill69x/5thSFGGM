@@ -1,0 +1,21 @@
+{
+  "name": "Advanced Flight Simulation",
+  "version": "1.0.0",
+  "author": "5thSFGGM",
+  "description": "Complete flight simulation system for Arma Reforger with configurable control surfaces, wing sections, and thrust vectoring capabilities",
+  "dependencies": [],
+  "gameVersion": "1.0.0",
+  "components": {
+    "scripts": "scripts/",
+    "configs": "configs/",
+    "data": "data/"
+  },
+  "features": [
+    "Realistic aerodynamics simulation",
+    "Configurable wing sections and control surfaces",
+    "Aileron, elevator, and rudder systems",
+    "F-35 style thrust vectoring",
+    "Modular component architecture",
+    "Multi-aircraft support"
+  ]
+}

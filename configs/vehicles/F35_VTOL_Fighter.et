@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EntityTemplate version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<General>
+		<Name>F-35B VTOL Fighter</Name>
+		<Description>Advanced stealth multirole fighter with VTOL capability and thrust vectoring</Description>
+	</General>
+
+	<CustomComponents>
+		<!-- Aircraft Configuration -->
+		<AircraftConfiguration>
+			<Preset>VTOL_FIGHTER</Preset>
+		</AircraftConfiguration>
+
+		<!-- Flight Physics -->
+		<FlightPhysicsComponent>
+			<Mass>14500</Mass>
+			<WingArea>42.7</WingArea>
+			<DragCoefficient>0.021</DragCoefficient>
+			<MaxLiftCoefficient>1.6</MaxLiftCoefficient>
+			<StallAngle>15</StallAngle>
+		</FlightPhysicsComponent>
+
+		<!-- Engine System -->
+		<EngineComponent>
+			<Type>TURBOFAN</Type>
+			<MaxThrust>191000</MaxThrust>
+			<MilitaryThrust>128000</MilitaryThrust>
+			<IdleThrust>25000</IdleThrust>
+			<HasAfterburner>true</HasAfterburner>
+			<SpoolUpTime>2.0</SpoolUpTime>
+			<SpoolDownTime>1.5</SpoolDownTime>
+			<OptimalAltitude>11000</OptimalAltitude>
+			<OptimalEfficiency>0.85</OptimalEfficiency>
+			<FuelConsumptionMax>900</FuelConsumptionMax>
+			<HasThrustReversers>false</HasThrustReversers>
+		</EngineComponent>
+
+		<!-- Thrust Vectoring System -->
+		<ThrustVectoringComponent>
+			<NozzleType>SINGLE_NOZZLE</NozzleType>
+			<MaxPitchDeflection>95</MaxPitchDeflection>
+			<MaxYawDeflection>20</MaxYawDeflection>
+			<DeflectionRate>30</DeflectionRate>
+			<VTOLCapable>true</VTOLCapable>
+			<VTOLTransitionSpeed>80</VTOLTransitionSpeed>
+			<VectoringEfficiency>0.85</VectoringEfficiency>
+			<NozzlePosition>0 0 -5</NozzlePosition>
+		</ThrustVectoringComponent>
+
+		<!-- Main Wing (Left) -->
+		<WingComponent name="MainWingLeft">
+			<Side>LEFT</Side>
+			<Type>MAIN_WING</Type>
+			<TotalArea>21.35</TotalArea>
+			<AspectRatio>2.7</AspectRatio>
+			<OswaldEfficiency>0.75</OswaldEfficiency>
+			<LiftCurveSlope>5.2</LiftCurveSlope>
+			<ZeroLiftAoA>0</ZeroLiftAoA>
+		</WingComponent>
+
+		<!-- Main Wing (Right) -->
+		<WingComponent name="MainWingRight">
+			<Side>RIGHT</Side>
+			<Type>MAIN_WING</Type>
+			<TotalArea>21.35</TotalArea>
+			<AspectRatio>2.7</AspectRatio>
+			<OswaldEfficiency>0.75</OswaldEfficiency>
+			<LiftCurveSlope>5.2</LiftCurveSlope>
+			<ZeroLiftAoA>0</ZeroLiftAoA>
+		</WingComponent>
+
+		<!-- Control Surfaces -->
+		<ControlSurfaceComponent name="AileronLeft">
+			<Type>AILERON_LEFT</Type>
+			<MaxDeflection>25</MaxDeflection>
+			<DeflectionRate>60</DeflectionRate>
+			<Area>1.2</Area>
+			<Effectiveness>0.9</Effectiveness>
+			<Position>-5 0 -2</Position>
+			<MomentArm>5.5</MomentArm>
+		</ControlSurfaceComponent>
+
+		<ControlSurfaceComponent name="AileronRight">
+			<Type>AILERON_RIGHT</Type>
+			<MaxDeflection>25</MaxDeflection>
+			<DeflectionRate>60</DeflectionRate>
+			<Area>1.2</Area>
+			<Effectiveness>0.9</Effectiveness>
+			<Position>5 0 -2</Position>
+			<MomentArm>5.5</MomentArm>
+		</ControlSurfaceComponent>
+
+		<ControlSurfaceComponent name="ElevatorLeft">
+			<Type>ELEVATOR_LEFT</Type>
+			<MaxDeflection>30</MaxDeflection>
+			<DeflectionRate>50</DeflectionRate>
+			<Area>1.5</Area>
+			<Effectiveness>0.95</Effectiveness>
+			<Position>-3 0 -6</Position>
+			<MomentArm>6.0</MomentArm>
+		</ControlSurfaceComponent>
+
+		<ControlSurfaceComponent name="ElevatorRight">
+			<Type>ELEVATOR_RIGHT</Type>
+			<MaxDeflection>30</MaxDeflection>
+			<DeflectionRate>50</DeflectionRate>
+			<Area>1.5</Area>
+			<Effectiveness>0.95</Effectiveness>
+			<Position>3 0 -6</Position>
+			<MomentArm>6.0</MomentArm>
+		</ControlSurfaceComponent>
+
+		<ControlSurfaceComponent name="Rudder">
+			<Type>RUDDER</Type>
+			<MaxDeflection>30</MaxDeflection>
+			<DeflectionRate>40</DeflectionRate>
+			<Area>2.0</Area>
+			<Effectiveness>0.85</Effectiveness>
+			<Position>0 2 -7</Position>
+			<MomentArm>7.0</MomentArm>
+		</ControlSurfaceComponent>
+
+		<!-- Flight Control Input -->
+		<FlightControlInputComponent>
+			<ControlMode>SIMULATION</ControlMode>
+			<PitchSensitivity>1.0</PitchSensitivity>
+			<RollSensitivity>1.0</RollSensitivity>
+			<YawSensitivity>0.8</YawSensitivity>
+			<ThrottleSensitivity>0.5</ThrottleSensitivity>
+			<MouseControl>true</MouseControl>
+			<JoystickSupport>true</JoystickSupport>
+			<Deadzone>0.1</Deadzone>
+			<InputSmoothing>0.85</InputSmoothing>
+		</FlightControlInputComponent>
+	</CustomComponents>
+
+	<VehicleProperties>
+		<Mass>14500</Mass>
+		<MaxSpeed>556</MaxSpeed>
+		<CruiseSpeed>250</CruiseSpeed>
+		<ServiceCeiling>15000</ServiceCeiling>
+	</VehicleProperties>
+</EntityTemplate>
